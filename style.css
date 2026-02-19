@@ -1,0 +1,111 @@
+/* Reset & Body */
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #0f172a;
+  color: #f1f5f9;
+  display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background-color: #1e293b;
+  padding: 20px;
+  height: 100vh;
+  box-sizing: border-box;
+}
+.sidebar h2 {
+  margin-bottom: 30px;
+  text-align: center;
+}
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+.sidebar ul li {
+  margin: 20px 0;
+  cursor: pointer;
+}
+
+/* Main content */
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background-color: #1e293b;
+  align-items: center;
+}
+.market-selector select {
+  padding: 5px 10px;
+  border-radius: 5px;
+  background-color: #0f172a;
+  color: #f1f5f9;
+  border: 1px solid #334155;
+}
+.profile {
+  background-color: #334155;
+  padding: 5px 15px;
+  border-radius: 20px;
+}
+
+/* Dashboard layout */
+.dashboard {
+  display: flex;
+  flex: 1;
+  padding: 20px;
+  gap: 20px;
+}
+
+/* Chart */
+.chart-container {
+  flex: 2;
+  background-color: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* Trade Box */
+.trade-box {
+  flex: 1;
+  background-color: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+}
+.trade-box input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #334155;
+  margin-bottom: 10px;
+  background-color: #0f172a;
+  color: #f1f5f9;
+}
+.trade-box .buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+.buy {
+  background-color: #22c55e;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  color: #fff;
+}
+.sell {
+  background-color: #ef4444;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  color: #fff;
+}

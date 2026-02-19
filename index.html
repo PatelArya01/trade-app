@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TradeX Demo Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>TradeX</h2>
+    <ul>
+      <li>Dashboard</li>
+      <li>Markets</li>
+      <li>Portfolio</li>
+      <li>Watchlist</li>
+      <li>Settings</li>
+    </ul>
+  </div>
+
+  <!-- Main content -->
+  <div class="main">
+    
+    <!-- Header -->
+    <div class="header">
+      <div class="market-selector">
+        <select id="market">
+          <option value="BTCUSDT">BTC/USDT</option>
+          <option value="ETHUSDT">ETH/USDT</option>
+          <option value="BNBUSDT">BNB/USDT</option>
+        </select>
+      </div>
+      <div class="profile">User</div>
+    </div>
+
+    <!-- Dashboard -->
+    <div class="dashboard">
+      
+      <!-- Chart -->
+      <div class="chart-container">
+        <h3>BTC/USDT</h3>
+        <canvas id="priceChart"></canvas>
+      </div>
+
+      <!-- Trade Box -->
+      <div class="trade-box">
+        <h3>Buy / Sell</h3>
+        <input type="number" id="amount" placeholder="Amount">
+        <div class="buttons">
+          <button class="buy">Buy</button>
+          <button class="sell">Sell</button>
+        </div>
+        <p>Balance: <span id="balance">10000</span> USDT</p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
